@@ -1,4 +1,4 @@
-* Admins (A)
+* **Admins (A)**
 * * A adds Sponsored Content
 * * A confirms NM Credentials
 * * A flags Photo
@@ -6,7 +6,7 @@
 * * A removes M
 * * A confirms credit card number
 * * A filters content
-* Members/Idols (M/MI)
+* **Members/Idols (M/MI)**
 * * M accepts Invitation
 * * M accepts TOS
 * * M confirms Information
@@ -32,13 +32,13 @@
 * * M look at feed
 * * M looks at members they invite
 * * M toggles privacy settings
-* New Members (NM)
+* **New Members (NM)**
 * * NM accepts invitation
 * * NM rejects invitation (time out 4 days)
 * * NM signs up on site.
 * * NM receives invitation via email
 * * NM looks at who invite them
-* Owner (O)
+* **Owner (O)**
 * * O buys MI
 * * O removes/adds A
 
