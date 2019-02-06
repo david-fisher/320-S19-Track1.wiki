@@ -1,12 +1,12 @@
-*Admins (A)
-**A adds Sponsored Content
-**A confirms NM Credentials
-**A flags Photo
-**A filters M’s Photo
-**A removes M
-**A confirms credit card number
-**A filters content
-*Members/Idols (M/MI)
+* Admins (A)
+** A adds Sponsored Content
+** A confirms NM Credentials
+** A flags Photo
+** A filters M’s Photo
+** A removes M
+** A confirms credit card number
+** A filters content
+* Members/Idols (M/MI)
 **M accepts Invitation
 **M accepts TOS
 **M confirms Information
