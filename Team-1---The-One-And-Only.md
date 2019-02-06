@@ -5,3 +5,6 @@ This is the main page for Team 1, where our roles, user stories, areas of resear
 * April Fu (binggan007)- Secretary
 * Oscar Vidal Rubio (Ovidal605)- Customer Liason
 * Caroline Kim (kyumin0409)- Integration Liason
+
+# Project Tracking
+*https://docs.google.com/spreadsheets/d/1J9IENBvM7MgFzqn9-CE2Jkg3LhR3udydvbg2f1eDOII/edit?usp=sharing
