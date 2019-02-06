@@ -7,8 +7,8 @@ This is the main page for Team 1, where our roles, user stories, areas of resear
 * Caroline Kim - Integration Liason
 
 # Contact Info
-* Name                    Github ID     Email Address
-* Yu Fu	                  binggan007	yuf@umass.edu
-* Oscar Vidal Rubio	  Ovidal605	ovidalrubio@umass.edu
-* Caroline Kim	          kyumin0409	kyuminkim@umass.edu
-* Alex Vukovic	          AVukovic	avukovic@umass.edu
+* Name                    Github ID     
+* Yu Fu	                  binggan007	
+* Oscar Vidal Rubio	  Ovidal605	
+* Caroline Kim	          kyumin0409	
+* Alex Vukovic	          AVukovic	
