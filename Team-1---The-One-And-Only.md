@@ -5,3 +5,5 @@ This is the main page for Team 1, where our contact info, user stories, areas of
 * April Fu - Secretary
 * Oscar Vidal Rubio - Customer Liason
 * Caroline Kim - Integration Liason
+
+# Contact Info
