@@ -1,5 +1,5 @@
 * Admins (A)
-* * A adds Sponsored Content
+ * A adds Sponsored Content
 * * A confirms NM Credentials
 * * A flags Photo
 * * A filters M’s Photo
