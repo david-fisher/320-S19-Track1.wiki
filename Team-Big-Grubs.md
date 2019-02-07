@@ -1,7 +1,7 @@
 # Members (GitHub ID)
 
 ## Project Leader
-Jesica Quinon
+Jesica Quinones
 
 ## Team Leader
 Chigozie Ikoro (chigozieikoro)
