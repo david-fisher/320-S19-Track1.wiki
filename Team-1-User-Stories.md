@@ -68,9 +68,9 @@
   * NM accepts invitation within 4 days following the link sent by the other member of which the NM can see the posts and the NM is now eligible to sign up his or her account.
   * NM declined the invitation within 4 days or the invitation is invalid after 4 days.
   * NM invited by other members signs up on site and needs to verify the credit card info to have a valid account.
-  * NM receives invitation link via email.
+  * NM receives invitation link via email sent by the inviter.
   * NM looks at who invite him or her and will be able to see the inviter forever.
 * **Owner (O)**
   * O buys MI
-  * O removes/adds A
+  * O removes/adds A?? (The owner removes or adds an admin.)
 
