@@ -12,7 +12,7 @@
     * M clicks on the link and is redirected to the MO website and starts the sign-up process.
   * M signs up
     * M fills in the information fields required by MO
-    * Clicks on "verify" button and is sent a new email with a link to the verification page
+    * Clicks on the "verify" button and is sent a new email with a link to the verification page
   * M accepts TOS
     * After completing the sign-up and verification process, M is redirected to the TOS.
     * M "reads" the TOS
@@ -22,10 +22,10 @@
     * M confirms CC Info
       * M must look over CC credentials
       * **M must be notified that money will be taken from this account**
-      * M clicks "confirm" button and is instructed to look at bank statement and email
+      * M clicks "confirm" button and is instructed to look at a bank statement and email
     * M confirms CC Amount
       * M goes to their bank website
-      * M looks at bank statement
+      * M looks at the bank statement
       * M checks the amount taken
       * M goes to email, clicks on the link and is redirected to the verification page
       * M enters the exact amount taken from bank account
@@ -38,12 +38,12 @@
     * M confirms or declines
     * If M confirms then the other member will be notfied and will either accept or decline being followed 
   * M accepts being followed
-    * M recieves a notification that another M wants to follow them
+    * M receives a notification that another M wants to follow them
     * M either accepts or declines
     * If M accepts then magic happens and both users can now see each other's profiles
     * If M declines then nothing happens and the other M isn't notified
   * M unfollows M
-    * M clicks on the other persons profile
+    * M clicks on the other persons' profile
     * M clicks on the "unfollow" button
     * M gets a popup to verify that they want to unfollow that person
     * M confirms or declines
@@ -61,15 +61,15 @@
   * M follows/unfollows M
   * M is removed by A
   * M loses points (invitation got rejected)
-  * M look at feed
+  * M look at the feed
   * M looks at members they invite
   * M toggles privacy settings
 * **New Members (NM)**
-  * NM accepts invitation
-  * NM rejects invitation (time out 4 days)
-  * NM signs up on site.
-  * NM receives invitation via email
-  * NM looks at who invite them
+  * NM accepts invitation within 4 days following the link sent by the other member of which the NM can see the posts and the NM is now eligible to sign up his or her account.
+  * NM declined the invitation within 4 days or the invitation is invalid after 4 days.
+  * NM invited by other members signs up on site and needs to verify the credit card info to have a valid account.
+  * NM receives invitation link via email.
+  * NM looks at who invite him or her and will be able to see the inviter forever.
 * **Owner (O)**
   * O buys MI
   * O removes/adds A
