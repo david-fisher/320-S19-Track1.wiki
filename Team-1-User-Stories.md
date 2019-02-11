@@ -71,6 +71,6 @@
   * NM receives invitation link via email sent by the inviter.
   * NM looks at who invite him or her and will be able to see the inviter forever.
 * **Owner (O)**
-  * O buys MI
-  * O removes/adds A?? (The owner removes or adds an admin.)
+  * O buys members that are identified as idols, such that there can be enough average users in member only.
+  * O designates a person as an admin or O removes an admin for the better functionality of Members only in terms of administration.
 
