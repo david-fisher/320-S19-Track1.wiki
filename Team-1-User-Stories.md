@@ -8,27 +8,46 @@
   * A filters content
 * **Members/Idols (M/MI)**
   * M accepts Invitation
-    * M gets an email with a link to accept an invitation from an existing memeber.
-    * M clicks on the link and is redirected to the MO website and starts the sign up process.
+    * M gets an email with a link to accept an invitation from an existing member.
+    * M clicks on the link and is redirected to the MO website and starts the sign-up process.
   * M signs up
     * M fills in the information fields required by MO
     * Clicks on "verify" button and is sent a new email with a link to the verification page
   * M accepts TOS
-    * After completing the sign up and verification process, M is redirected to the TOS.
+    * After completing the sign-up and verification process, M is redirected to the TOS.
     * M "reads" the TOS
     * M clicks on "Accept TOS" button 
     * M gets redirected to their corresponding MO account
   * M confirms Information
+    * M confirms CC Info
+      * M must look over CC credentials
+      * **M must be notified that money will be taken from this account**
+      * M clicks "confirm" button and is instructed to look at bank statement and email
     * M confirms CC Amount
       * M goes to their bank website
       * M looks at bank statement
       * M checks the amount taken
-      * M goes to email, clicks on the link and is redirected to verification page
+      * M goes to email, clicks on the link and is redirected to the verification page
       * M enters the exact amount taken from bank account
       * M clicks on "next" button and is redirected to TOS page
-    * M confirms CC Info
   * M follows M
-  * * M unfollows M
+    * M sees a person they want to follow on their feed or by searching for a person
+    * M clicks on that person's profile
+    * M clicks on the "follow" button on that person's page
+    * M gets a popup to verify that they want to follow that person
+    * M confirms or declines
+    * If M confirms then the other member will be notfied and will either accept or decline being followed 
+  * M accepts being followed
+    * M recieves a notification that another M wants to follow them
+    * M either accepts or declines
+    * If M accepts then magic happens and both users can now see each other's profiles
+    * If M declines then nothing happens and the other M isn't notified
+  * M unfollows M
+    * M clicks on the other persons profile
+    * M clicks on the "unfollow" button
+    * M gets a popup to verify that they want to unfollow that person
+    * M confirms or declines
+    * If M accepts then magic happens and both users can no longer see each other's profile
   * M/MI invites NM
   * M/MI posts Content (points are added in)
     * M posts Comment
@@ -45,13 +64,13 @@
   * M look at feed
   * M looks at members they invite
   * M toggles privacy settings
-* **Members/Idols (M/MI)**
+* **New Members (NM)**
   * NM accepts invitation
   * NM rejects invitation (time out 4 days)
   * NM signs up on site.
   * NM receives invitation via email
   * NM looks at who invite them
-* **Members/Idols (M/MI)**
+* **Owner (O)**
   * O buys MI
   * O removes/adds A
 
