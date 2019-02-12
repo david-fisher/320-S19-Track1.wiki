@@ -49,19 +49,45 @@
     * M confirms or declines
     * If M accepts then magic happens and both users can no longer see each other's profile
   * M/MI invites NM
+    * M goes to their feed and clicks on the "invite" button
+    * M is redirected to a page where they must submit the email of the person they are trying to invite
+    * M clicks on "submit"
+    * M is notified that they will lose points and that the NM has 4 days to reply. An option to cancel or confirm is also displayed
+    * If M clicks confirm then the link is sent out and (maybe) a timer is displayed
   * M/MI posts Content (points are added in)
     * M posts Comment
+      * M scrolls on a photo
+      * M clicks on add comment button
+      * M types comment and submmits
+      * A popup with the amount of points gained is displayed
     * M posts Link
     * M posts Photo
+      * M goes to their profile
+      * M clicks on add photo
+      * M chooses photo from computer
+      * M adds filter to photo if desired
+      * M clicks post
+      * A popup with the amount of points gained is displayed
     * M posts Status
-  **M updates profile
-  * M sets the profile to private.
+      * M goes to their profile
+      * M clicks on status button
+      * M types status and submits
+      * A popup with the amount of points gained is displayed
+  *M updates profile
   * M signs in/out
+    * Signs in
+      * M goes to MO website
+      * M enters email and password
+      * If succesful M is redidrected to their feed
+      * Else credentials need to be reentered
+    * Signs out
+      * M clicks on gear icon
+      * M clicks on sign out option
+      * M is redirected to MO sign in page
   * M forgets Credentials (need some system to help them log in)
-  * M follows/unfollows M
   * M is removed by A
   * M loses points (invitation got rejected)
-  * M look at the feed
+  * M looks at the feed
   * M looks at members they invite
   * M toggles privacy settings
 * **New Members (NM)**
