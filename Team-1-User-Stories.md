@@ -1,11 +1,19 @@
 * **Admins (A)**
   * A adds Sponsored Content
+    * A selects item/location in image to replace with/place sponsored asset (provided by sponsor).
+    * A selects sponsor filter (provided by sponsor) to superimpose on image.
+    * A removes sponsor competitor asset (list of competitors provided by sponsor).
   * A confirms NM Credentials
+    * A is presented with a completed application that passes info-check, can manually approve/disapprove.
   * A flags Photo
-  * A filters M’s Photo
+    * A is alerted to a potential 'bad photo' (sexual in nature, explicative, etc) detected via algorithm, opts to flag.
+    * A comes across photo, manually flags. Flagged photos become invisible to all members except uploader while reviewed.
+  * A filters M's Content
+    * A filters M's photo, censoring or removing content at A's discretion.
+    * A filters M's comment, censoring or removing content at A's discretion.
+    * A filters M's status, censoring or removing content at A's discretion.
   * A removes M
-  * A confirms credit card number
-  * A filters content
+    * A can choose to deactivate M's account, and flag their data as either 'good' (to keep) or 'bad' (not to keep).
 * **Members/Idols (M/MI)**
   * M accepts Invitation
     * M gets an email with a link to accept an invitation from an existing member.
