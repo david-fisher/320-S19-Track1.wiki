@@ -100,11 +100,27 @@
   * M toggles privacy settings
 * **New Members (NM)**
   * NM accepts invitation within 4 days following the link sent by the other member of which the NM can see the posts and the NM is now eligible to sign up his or her account.
+      * NM receives the invitation link from their friend through email.
+      * NM clicks on the invitation link and is directed to the Members Only page.
+      * NM lands on the Members Only page and is able to sign up using their credit card information.
   * NM declined the invitation within 4 days or the invitation is invalid after 4 days.
+      * NM receives the invitation link from their friend through email.
+      * NM decides to ignore the invitation.
+      * After 4 days, NM tries to accept the invitation, but the link is expired.
   * NM invited by other members signs up on site and needs to verify the credit card info to have a valid account.
+      * NM signs up by entering their credit card information in.
+      * In couple days, NM checks their bank account and notices a small payment to Members Only.
+      * NM logs back in to Members Only and verifies the credit card info by entering the exact amount of the payment made.
+      * After a couple days, the payment originally made is refunded.
   * NM receives invitation link via email sent by the inviter.
+      * NM checks their email to find an email from a friend with the invitation link.
   * NM looks at who invite him or her and will be able to see the inviter forever.
 * **Owner (O)**
   * O buys members that are identified as idols, such that there can be enough average users in member only.
+      * O offers some amount of money to I.
+      * I accepts the offer and becomes identified as idols in Members Only.
+      * I has infinite number of points and is able to invite members into their community.
   * O designates a person as an admin or O removes an admin for the better functionality of Members only in terms of administration.
+      * O designates a person as admin.
+      * O removes a person from admin position because the admin has been misusing their power.
 
