@@ -1,7 +1,8 @@
 _The main page for Team Red_
 
 ## Team
-* **Cole Smith** (Team Leader): Th3OnlyN00b
+* Thomas Katz (Project Manager): thomask156
+**Cole Smith** (Team Leader): Th3OnlyN00b
 * **Matthew Clinton** (Secretary): mfclinton
 * **Dhruv Khurana** (Client Liaison): khuranadhruv18
 * **Andrew Yetts** (Integration Liaison): ayetts
