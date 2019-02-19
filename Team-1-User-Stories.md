@@ -65,39 +65,64 @@
   * M/MI posts Content (points are added in)
     * M posts Comment
       * M scrolls on a photo
-      * M clicks on add comment button
-      * M types comment and submmits
-      * A popup with the amount of points gained is displayed
+      * M clicks on the add comment button
+      * M types comment and submits
+      * A popup with the number of points gained is displayed
     * M posts Link
+      * M clicks on post status button
+      * M enters a link as well as a description
+      * The system shortens the link when the user clicks on the post button
     * M posts Photo
       * M goes to their profile
       * M clicks on add photo
-      * M chooses photo from computer
-      * M adds filter to photo if desired
+      * M chooses a photo from computer
+      * M adds a filter to photo if desired
       * M clicks post
-      * A popup with the amount of points gained is displayed
+      * A popup with the number of points gained is displayed
     * M posts Status
       * M goes to their profile
-      * M clicks on status button
+      * M clicks on the status button
       * M types status and submits
-      * A popup with the amount of points gained is displayed
+      * A popup with the number of points gained is displayed
   *M updates profile
   * M signs in/out
     * Signs in
       * M goes to MO website
       * M enters email and password
-      * If succesful M is redidrected to their feed
+      * If successful M is redirected to their feed
       * Else credentials need to be reentered
     * Signs out
-      * M clicks on gear icon
-      * M clicks on sign out option
+      * M clicks on the gear icon
+      * M clicks on the sign out option
       * M is redirected to MO sign in page
   * M forgets Credentials (need some system to help them log in)
+    * M clicks on the forgot password button on the login page
+    * M is sent an email with a reset password link
+    * M clicks on the link
+    * M is prompted to enter a new password twice
+    * New credentials are saved by the system
+    * M must navigate to the login page again
   * M is removed by A
+    * M logs into account and are notified that they have been removed for misconduct
+    * M can no longer do anything on the site and all billing must be stopped
   * M loses points (invitation got rejected)
+    * M sends an invitation link to NM
+    * NM does not respond within the allotted time
+    * M is notified that the time has run out
+    * M loses points
   * M looks at the feed
+    * M logs in and is sent to their feed
   * M looks at members they invite
+    * M clicks on the search bar
+    * M enters the name of the person that they have invited
+    * M clicks on that name
+    * M sees that person's profile
   * M toggles privacy settings
+    * M clicks on the gear icon
+    * A drop-down menu appears with different options
+    * M clicks on privacy settings
+    * M toggles their privacy settings
+    * M clicks on save settings button
 * **New Members (NM)**
   * NM accepts invitation within 4 days following the link sent by the other member of which the NM can see the posts and the NM is now eligible to sign up his or her account.
       * NM receives the invitation link from their friend through email.
