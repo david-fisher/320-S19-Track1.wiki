@@ -26,4 +26,4 @@ _The main page for Team Red_
 2. Payment Gateway handles the transaction and communicated with Payment Processor
 3. Payment Processor communcates with credit card companies and banks
 
-payment processors cost money :(
+**Stripe**: Securely make credit card transactions with StripeJS. Charges a flat rate of 2.9% + 30¢. Data portability, meaning they provide assistance for transferring CC information to another processing service if we change our mind. 
