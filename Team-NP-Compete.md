@@ -87,13 +87,13 @@ Bob is finished with changing his account settings and selects a Members Only bu
 
 #### Reward/Punishment System: 
 Bob is able to receive points for participating on Members Only.
-Bob receives points as follows: 
-Bob gains +100 A successful invitation 
-Bob gains +25 Share photos
-Bob gains +10 Comment on posts
-Bob loses points as follows (points cannot be less than 0): 
-Bob loses -100 on unsuccessful invitation
-Bob’s points are reset to 0 if content is flagged and removed
+##### Bob receives points as follows: 
+* Bob gains +100 A successful invitation 
+* Bob gains +25 Share photos
+* Bob gains +10 Comment on posts
+##### Bob loses points as follows (points cannot be less than 0): 
+* Bob loses -100 on unsuccessful invitation
+* Bob’s points are reset to 0 if content is flagged and removed
 
 
 #### Image Filtering:
