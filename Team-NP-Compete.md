@@ -8,9 +8,9 @@
 
 ## User Stories and Non-Functional Requirements 
 
-User Stories
-Who does what to whom with what and why?
-Account Creation:
+### User Stories
+_Who does what to whom with what and why?_
+#### Account Creation:
 Bob receives an invitation link.
 Bob is redirected to an account creation web page in their web browser.
 Bob provides real name, e-mail, address, billing information and CC info (based on Stripe API), birthday.
@@ -20,22 +20,22 @@ Bob checks his credit card statement to get the exact amount that was charged fo
 Bob fills in the amount in a popup window in his browser.
 Bob’s account is now created and he is redirected to his Members Only homepage.
 
-Members Only Feed: 
+#### Members Only Feed: 
 Bob is able to scroll through other user’s posts that he is able to view
 Bob is able to view his own posts in the main feed
 Bob’s feed content will contains status updates, images, and comments
 Bob is able to select images that appear in his feed and apply filters which are then posted
 Bob is able to select an account settings button from the feed page
 
-User Posting:
-Commenting:
+#### User Posting:
+##### Commenting:
 Bob is browsing the feed and sees a post (photo, status, or link) that he would like to comment on.
 Bob selects the ‘Add a comment’ box.
 Bob types in his comment which may consist of text, hashtags, or URLs.
 Bob selects a submit button.
 Bob’s comment is now visible on Members Only.
 
-Photos:
+##### Photos:
 Bob wants to post a new photo to his feed.
 Bob selects a post photo button available from the top of the post box on his feed.
 Bob is prompted to upload a photo from his computer, and is presented with a file browser.
@@ -43,18 +43,18 @@ Bob selects the photo he wants from his system’s file browser.
 Bob selects the “next” button at the top right of the box where his photo is presented to him.
 Bob is presented with filtering options for his photo before uploading to his feed.
 
-Link:
+##### Link:
 Bob wants to post a link to his feed.
 Bob selects the link button available from the top of the post box on his feed.
 Bob types / pastes the link into the popup box.
 Bob selects the submit button and the link is shortened and uploaded into the post box for any additional text to be posted with it.
 
-Status:
+##### Status:
 Bob wants to post a status to his feed.
 Bob types a status into the “Post” box.
 Bob select the submit button and the post is uploaded to the Members Only feed.
 
-Inviting New Users:
+#### Inviting New Users:
 Bob has accumulated enough points (100 points needed) to enable his invitation functionality.
 Bob wants to invite an outside friend to Members Only. His name is Bib.
 Bob goes to his account screen and selects the newly activated “invite new member” button.
@@ -66,7 +66,7 @@ Members Only sends an email to Bib’s address with a link to the login page.
 Bib repeats the account creation user story, as long as he does so within 4 days of getting his invitation.
 If Bib waits until after the 4th day, the link expires and Bib is no longer allowed to create an account using this link. Bob also loses 100 points in this scenario. 
 
-Account Settings:
+#### Account Settings:
 Bob selects an account settings button available to him above his feed.
 Bob is redirected to his Members Only account settings page.
 
@@ -85,7 +85,7 @@ Bob can have his account privacy set to “only visible to invitees”
 
 Bob is finished with changing his account settings and selects a Members Only button to go back to the main feed. 
 
-Reward/Punishment System: 
+#### Reward/Punishment System: 
 Bob is able to receive points for participating on Members Only.
 Bob receives points as follows: 
 Bob gains +100 A successful invitation 
@@ -96,7 +96,7 @@ Bob loses -100 on unsuccessful invitation
 Bob’s points are reset to 0 if content is flagged and removed
 
 
-Image Filtering:
+#### Image Filtering:
 Bob wants to filter a photo he posted on his feed.
 Bob selects the photo in the feed and selects the “filter photo button”.
 Bob views the filters in the editor view by selecting on the one he wishes to apply.
@@ -122,7 +122,7 @@ Bob/Admin selects the photo and selects the “filter photo button”.
 Bob/Admin selects the “remove filter” button in the editor view.
 The photo is now in its original state. (Of course, Bob cannot remove the Admin’s filter because he doesn’t even know it’s there)
 
-Owner Functionality: 
+#### Owner Functionality: 
 Bab, the Owner, wants to invite Bub (a B-list celebrity) to Members Only.
 Bab navigates to their account settings page to the “invite new member” button.
 Bab adds Bub’s email address to the dialogue box that pops up and selects submit.
@@ -136,11 +136,11 @@ Bab wants to make Beb an admin on Members Only.
 Bab navigates to Beb’s profile page and selects the “make admin” button.
 Members Only now upgrades Beb’s user privileges to “admin” status.
 
-Outside World Functionality:
+#### Outside World Functionality:
 Sally, who is not a member of Members only, cannot view the main feed.
 Sally can view the generic login/home page
 
-Logging in/out: 
+#### Logging in/out: 
 Bob wants to login to Members Only to see his home page.
 Bob navigates to the Members Only login page in his web browser.
 Bob correctly enters his password in the password box.
@@ -164,8 +164,8 @@ Bob’s browser is redirected to the Members Only login form.
 
 
 
-Non-Functional Requirements
-Database:
+### Non-Functional Requirements
+#### Database:
 We will need a PostgreSQL(https://www.postgresql.org/) relational database running on a Windows or Linux server. 
 It is released under the PostgreSQL license which is similar to the BSD or MIT licenses. It is completely free and open-source to use for any purpose, but no warranty or support will be provided.
 
@@ -176,17 +176,17 @@ User identification information (password, name, address)
 Members Only Content (image links, comments)
 User usage data (IP address, time spent hovering over graphic elements)
 
-Web Server:
+#### Web Server:
 We believe the best service to use for web server is Node.js. This is because we foresee Javascript acting as the main link between our web pages and the database populating them. Javascript is an extremely powerful language in the world of website development, which ultimately is what Members Only is. JavaScript will be able to act as the bridge between our web pages and our database. As a result our research has shown that Node.js is the best service when planning to integrate large amounts of Javascript. Node.js also has the benefit of being quick, has a large user base for debugging as it is an open-source platform, and importantly open-source means free. As a result, this is why we have selected Node.js for our web server.
 
-Credit Card Processing:
+#### Credit Card Processing:
 We will use Stripe credit card processing software to handle all credit card charging and validation requirements. Stripe can work alongside PostgreSQL by providing support for storing, updating, and validating user credit card information. The API is supported in Curl, Ruby, Python, PHP, Java, Node.js, Go, .NET which can easily coordinate with our back-end implementation. Stripe provides documentation which includes examples for nearly all credit card charging/storage use cases, and has an extremely well written instruction suit on how to develop tests utilizing the software. Its API is one of the most capable and informative in its class. The API can be found here https://stripe.com/docs/api. 
 
 Stripe also supports subscription payments, making our quarterly credit card charges integrate smoothly into the software. We need to lock down credit card information, so relying on open-source software would be a red flag. Stripe’s rate is 2.9% + 30¢ per successful charge.
 
 Stripe has a flexible bulk micropayment option, you can negotiate a deal with them directly and you can also defer payments to avoid the number of times you have to pay the fee: https://support.stripe.com/questions/batch-multiple-transactions-from-one-customer-into-a-single-charge
 
-Environment, Performance, and Privacy: 
+#### Environment, Performance, and Privacy: 
 For our usage, the technologies outlined above work well in conjunction. For example, we would be using Node JS for our Web Server, which integrates nicely with our database, our credit card processing, and is built using Javascript which simplifies our development quite a bit.
 
 When talking performance, we can outline a few acceptable outcomes and provide limits on what becomes unacceptable. For most users, page load times should take no longer than 3 seconds on an average consumer machine with a consumer grade wifi connection. Any longer, on any page, at any time (unless they have a subpar machine running on wind power that is 400 million miles from the sun), and our users will become frustrated.
