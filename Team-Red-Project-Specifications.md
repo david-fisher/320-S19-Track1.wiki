@@ -651,9 +651,7 @@ Thomas decides that his old life motto is no longer relevant after finding out t
 
 ##### Owner Creates an Owner Account
 
-A Member's Only Owner is looking to add another Owner due to intense workload of being an Owner on such a widely popular site. The Owner navigates to the Create Owner button on the side and selects it. Similar to 
-
-[User Story 21](#heading=h.haou9bje3ffr), The Owner fills in the credentials for this new Owner account, meaning the new Owner's email and Password, and hits submit. The system processes the request and creates an Owner account with those credentials.
+A Member's Only Owner is looking to add another Owner due to intense workload of being an Owner on such a widely popular site. The Owner navigates to the Create Owner button on the side and selects it. Similar to User Story 21, The Owner fills in the credentials for this new Owner account, meaning the new Owner's email and Password, and hits submit. The system processes the request and creates an Owner account with those credentials.
 
 
 #### User Story 29:
