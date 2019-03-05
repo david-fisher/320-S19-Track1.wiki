@@ -653,8 +653,6 @@ Thomas decides that his old life motto is no longer relevant after finding out t
 
 A Member's Only Owner is looking to add another Owner due to intense workload of being an Owner on such a widely popular site. The Owner navigates to the Create Owner button on the side and selects it. Similar to 
 
-<p id="gdcalert45" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "User Story 21"). Did you generate a TOC? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert46">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
 [User Story 21](#heading=h.haou9bje3ffr), The Owner fills in the credentials for this new Owner account, meaning the new Owner's email and Password, and hits submit. The system processes the request and creates an Owner account with those credentials.
 
 
