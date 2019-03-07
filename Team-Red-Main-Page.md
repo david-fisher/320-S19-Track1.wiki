@@ -9,7 +9,10 @@ _The main page for Team Red_
 * **Jack Flynn** (Assistant to the Regional Manager): jdflynn
 
 ## Research
-### Web Server
+### Web Server Front End:
+https://docs.google.com/presentation/d/e/2PACX-1vQPDgnA0rmE6HW2PlYQHBI0lCabYa-1yle8FePWnPUfPTX4XV-4uG_mU84Zsg3qUiR4mVJOwd1EEWuH/pub?start=false&loop=false&delayms=3000
+
+### Web Server and Serverside Languages
 **NodeJS**: Single-threaded, asynchronous, and I/O operations don't block. Event-driven architecture. Compiled with Google's V8.
 
 **PHP**: Synchronous and I/O blocks. Each server request creates an additional PHP interpreter; uses up lots of RAM. Interpretted at run-time.
