@@ -1,7 +1,7 @@
 ## Members
 * Marc Rossi - Team Leader 
 * David Koleczek - Secretary
-* [Jacob Calkins](jcalkins@umass.edu) - Integration Liaison (email me if you are an IL not on the slack channel)
+* [Jacob Calkins](mailto:jcalkins@umass.edu) - Integration Liaison (email me if you are an IL not on the slack channel)
 * Matthew Gimlewicz - Customer Liaison 
 * Haoc Chen
 * Nicolas Dumont - Project Manager
