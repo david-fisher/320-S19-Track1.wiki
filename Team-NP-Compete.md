@@ -6,6 +6,8 @@
 * Haoc Chen
 * Nicolas Dumont - Project Manager
 
+Model 2 => login, CC processing activities, registration, photo upload, status posting, comment posting
+
 ## User Stories and Non-Functional Requirements 
 
 ### User Stories
