@@ -2,7 +2,7 @@
 Implementing web server API
 
 # Web Server API
-[[Link]](https://docs.google.com/document/d/1eQrojJo92IDMPNOe864Mrdm1kgtqEV2eV4pCDPDeSMg/edit?usp=sharing)
+Coming Soon
 
 ## Project Leader
 Jesica Quinones (jesicaqp)
