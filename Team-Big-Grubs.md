@@ -5,21 +5,27 @@ Implementing web server API
 Coming Soon
 
 ## Project Leader
+Leads the project.
 Jesica Quinones (jesicaqp)
 
 ## Team Leader
+Leads the team.
 Chigozie Ikoro (chigozieikoro)
 
 ## Secretary
+Writes the documents.
 Eric Tang (ericdotbiz)
 
 ## Customer Liason
+Interfaces with the customer.
 Jack Broomer (jbroomer)
 
 ## Integration Liason
+Interfaces with the integration liasons of the other teams.
 Kyle Ewell (KyleEwell1)
 
 ## Support
+General support.
 Raj Patel (rajkishen7)
 
 # Requirements Document
