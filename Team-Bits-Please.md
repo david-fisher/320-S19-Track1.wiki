@@ -10,8 +10,8 @@ Brandon Curran
 Sharvil Kekre
 
 ## Customer Liaison
-JingHong Hu
+Wilson Chen
 
 ## Technical Member
-Wilson Chen
+JingHong Hu
 
