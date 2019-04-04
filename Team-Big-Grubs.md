@@ -2,31 +2,42 @@
 Implementing web server API
 
 # Web Server API
-[[A P I]](https://docs.google.com/document/d/1eQrojJo92IDMPNOe864Mrdm1kgtqEV2eV4pCDPDeSMg/edit?usp=sharing)
+[[API]](https://docs.google.com/document/d/1eQrojJo92IDMPNOe864Mrdm1kgtqEV2eV4pCDPDeSMg/edit?usp=sharing)
+
+# Starting the web server
+Navigate to the web server folder and run startup.bat.
+
+# Installing Apache 9
+_In case it doesn't work after a pull or you want a fresh install_
+
+1. [[Download]](https://tomcat.apache.org/download-90.cgi)
+2. Unzip
+3. Navigate to install_directory/bin with command prompt
+4. Run command `service install`
 
 ## Project Leader
-Leads the project.  
-**Jesica Quinones (jesicaqp)**
+**Jesica Quinones (jesicaqp)**  
+Leads the project.
 
 ## Team Leader
-Leads the team.  
-**Chigozie Ikoro (chigozieikoro)**
+**Chigozie Ikoro (chigozieikoro)**  
+Leads the team.
 
 ## Secretary
-Writes the documents.  
-**Eric Tang (ericdotbiz)**
+**Eric Tang (ericdotbiz)**  
+Writes the documents.
 
 ## Customer Liason
-Interfaces with the customer.  
-**Jack Broomer (jbroomer)**
+**Jack Broomer (jbroomer)**  
+Interfaces with the customer.
 
 ## Integration Liason
-Interfaces with the integration liasons of the other teams.  
-**Kyle Ewell (KyleEwell1)**
+**Kyle Ewell (KyleEwell1)**  
+Interfaces with the integration liasons of the other teams.
 
 ## Support
-General support.  
-**Raj Patel (rajkishen7)**
+**Raj Patel (rajkishen7)**  
+General support.
 
 # Requirements Document
 [[Link]](https://docs.google.com/document/d/1KgisWdlPKcrZ6Ai8K7FzAFr2oMJw04FCGCpRJo-i1Do/edit?usp=sharing)
