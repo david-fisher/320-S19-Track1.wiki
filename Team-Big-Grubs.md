@@ -15,6 +15,8 @@ _In case it doesn't work after a pull or you want a fresh install_
 3. Navigate to install_directory/bin with command prompt
 4. Run command `service install`
 
+# Members
+
 ## Project Leader
 **Jesica Quinones (jesicaqp)**  
 Leads the project.
