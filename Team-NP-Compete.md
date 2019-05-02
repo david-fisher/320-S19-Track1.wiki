@@ -3,7 +3,6 @@
 * David Koleczek - Secretary
 * [Jacob Calkins](mailto:jcalkins@umass.edu) - Integration Liaison (email me if you are an IL not on the slack channel)
 * Matthew Gimlewicz - Customer Liaison 
-* Haoc Chen
 * Nicolas Dumont - Project Manager
 
 Model 2 => login, CC processing activities, registration, photo upload, status posting, comment posting
